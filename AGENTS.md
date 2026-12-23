@@ -6,7 +6,7 @@
 - Keep secrets out of the repository, commit messages and logs.
 - @fredestante approves every proposal and personally merges changes to `main`.
 - Every change to `main` goes through a pull request. Never force-push to `main`.
-- Follow these merge rules while private. GitHub's free plan may not enforce them on private repositories. Enable the rules in settings when the repository becomes public.
+- GitHub's ruleset "Protect main" enforces the pull request and refuses force pushes. An outside contributor's workflow runs only after @fredestante approves it.
 
 ## Where things live
 
@@ -39,4 +39,4 @@ Propose the change and obtain approval from @fredestante before implementation. 
 
 ## State
 
-Private and being set up. Nothing has been published. This skeleton has no application, test suite or deployment.
+Public. The scores are on the site, at /benchmark; nothing is published here yet. This skeleton has no application, test suite or deployment.

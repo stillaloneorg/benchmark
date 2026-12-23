@@ -2,7 +2,7 @@
 
 This repository is for the transcription benchmark at stillalone.org. It is the home for the evaluation code, benchmark material and results used to compare model readings.
 
-The repository is private and being set up. Nothing has been published. It contains only the repository skeleton.
+The scores are at [stillalone.org/benchmark](https://stillalone.org/benchmark), with a CSV to download. The evaluation code and material are not here yet: this repository holds only its skeleton.
 
 ## Run and check locally
 
